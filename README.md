@@ -1,2 +1,4 @@
-# app-dev.
- My first repository
+My Favorate Series: The queen Gambit
+**miniseries**
+*The queen Gambit*
+
